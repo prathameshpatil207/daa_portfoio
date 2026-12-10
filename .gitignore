@@ -26,3 +26,6 @@ cpp/bin/
 *.njsproj
 *.sln
 *.sw?
+
+.vercel
+.env*
