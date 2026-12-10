@@ -1,0 +1,96 @@
+export const THEORY_ROUTES = [
+  {
+    path: '/theory/master-theorem',
+    shortTitle: 'Master Theorem',
+    title: 'Master Theorem',
+    group: 'Asymptotic Analysis',
+    summary: 'Solving divide-and-conquer recurrences T(n) = aT(n/b) + f(n) across all three cases.',
+  },
+  {
+    path: '/theory/strassen',
+    shortTitle: 'Strassen',
+    title: "Strassen's Matrix Multiplication",
+    group: 'Classic Algorithm Design Paradigm',
+    summary: 'Divide-and-conquer 7-product matrix multiplication reducing O(n³) to O(n^2.807).',
+  },
+  {
+    path: '/theory/combinatorial',
+    shortTitle: 'Combinatorial',
+    title: 'Generating Combinatorial Objects',
+    group: 'Classic Algorithm Design Paradigm',
+    summary: 'Systematic generation of permutations, combinations, and subsets with complexity analysis.',
+  },
+  {
+    path: '/theory/topological-sort',
+    shortTitle: 'Topo Sort',
+    title: 'Topological Sorting (DFS)',
+    group: 'Classic Algorithm Design Paradigm',
+    summary: 'Linear ordering of DAG vertices using Depth-First Search finish times and cycle detection.',
+  },
+  {
+    path: '/theory/skip-lists',
+    shortTitle: 'Skip Lists',
+    title: 'Skip Lists',
+    group: 'Advanced Structured Data Management',
+    summary: 'Probabilistic multi-level linked structure achieving O(log n) expected search, insert, and delete.',
+  },
+  {
+    path: '/theory/boyer-moore',
+    shortTitle: 'Boyer–Moore',
+    title: 'Boyer–Moore Pattern Matching',
+    group: 'Dynamic Programming & Space-Time Tradeoffs',
+    summary: 'Right-to-left pattern matching with bad-character and good-suffix shift heuristics.',
+  },
+  {
+    path: '/theory/tsp-branch-and-bound',
+    shortTitle: 'TSP (BnB)',
+    title: 'Traveling Salesperson Problem',
+    group: 'Limitations, Backtracking & Intractability',
+    summary: 'Branch-and-Bound state-space tree construction, matrix reduction bounding, and pruning.',
+  },
+];
+
+export const LAB_ROUTES = [
+  {
+    path: '/lab/strassen',
+    shortTitle: 'Strassen',
+    title: "Strassen's Matrix Multiplication",
+    group: 'Classic Algorithm Design Paradigms',
+    summary: 'C++ implementation & benchmark comparing Strassen vs conventional O(n³) multiplication.',
+  },
+  {
+    path: '/lab/combinatorial',
+    shortTitle: 'Combinatorial',
+    title: 'Generating Combinatorial Objects',
+    group: 'Classic Algorithm Design Paradigms',
+    summary: 'C++ generation of permutations, k-combinations, and bitmask subsets with scaling analysis.',
+  },
+  {
+    path: '/lab/topological-sort',
+    shortTitle: 'Topo Sort',
+    title: 'Topological Sorting using DFS',
+    group: 'Classic Algorithm Design Paradigms',
+    summary: "DFS post-order topological sort with cycle detection compared against Kahn's BFS algorithm.",
+  },
+  {
+    path: '/lab/skip-list',
+    shortTitle: 'Skip Lists',
+    title: 'Skip Lists',
+    group: 'Advanced Structured Data Management',
+    summary: 'Randomized Skip List (insert, delete, search) benchmarked against std::set (Red-Black Tree).',
+  },
+  {
+    path: '/lab/boyer-moore',
+    shortTitle: 'Boyer–Moore',
+    title: 'Boyer–Moore Pattern Matching',
+    group: 'String Processing & Space-Time Trade-offs',
+    summary: 'Bad-character + good-suffix Boyer–Moore compared with brute-force string matching.',
+  },
+  {
+    path: '/lab/tsp',
+    shortTitle: 'TSP (BnB)',
+    title: 'Traveling Salesperson Problem (BnB)',
+    group: 'Backtracking, Branch-and-Bound & Intractability',
+    summary: 'Least-cost Branch-and-Bound TSP compared with brute-force permutation search.',
+  },
+];
