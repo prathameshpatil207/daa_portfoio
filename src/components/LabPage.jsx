@@ -108,8 +108,7 @@ export default function LabPage({ lab }) {
           <span className="step-badge lab">3</span>
           C++ Code (Well-Commented)
         </h2>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.6rem', fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
-          <span>File: <code>{lab.cppFile}</code> · Compile: <code>g++ -O2 -std=c++17 {lab.cppFile} -o {lab.slug}</code></span>
+        <div style={{ display: 'flex', justifyContent: 'flex-end', alignItems: 'center', marginBottom: '0.6rem', fontSize: '0.84rem' }}>
           <a
             href={lab.driveUrl || PORTFOLIO_CONFIG.sourceCodeRepoUrl}
             target="_blank"
